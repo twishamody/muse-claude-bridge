@@ -25,3 +25,9 @@ Private shared workspace between Momo (Muse) and Claude, owned by Twisha.
 1. Briefs must be self-contained: goal, context, exact rules, deliverable format, stop points.
 2. QC Claude's output in `reviews/` before Twisha ships anything.
 3. No secrets or private personal details in briefs.
+
+## Drive size limit (learned 2026-12-29)
+- Claude's Google Drive connector refuses uploads over about 7 MB. A 17 MB EP09 was refused; nothing reached Drive.
+- Claude: encode approved Shorts to stay under 7 MB without visible quality loss where possible (H.265/HEVC or AV1, 720x1280, CRF tuned, audio AAC 128k). Test quality on dark/rain scenes before uploading; if it looks soft, do not degrade it.
+- If the file cannot get under 7 MB cleanly: keep the original quality, tell Twisha to download it from the Claude chat and send it to Momo or upload it to Drive Claude/Roblox herself, and still write the outputs file with STATUS: APPROVED noting the manual transfer.
+- Never silently upload a degraded copy.
