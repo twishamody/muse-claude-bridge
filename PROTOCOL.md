@@ -7,10 +7,16 @@ Private shared workspace between Momo (Muse) and Claude, owned by Twisha.
 - `outputs/` - Claude writes finished work here, same file name as the brief.
 - `reviews/` - Momo writes QC notes here, same file name as the brief.
 
+## Video lane (In This Town Roblox videos)
+- MP4s never go in this repo. Claude saves the finished MP4 to the Google Drive folder named `In This Town uploads`, file name matching the brief name, e.g. `2026-12-29-red-door.mp4`.
+- Claude then writes `outputs/<brief-name>.md` with: Drive file name, title, description, pinned comment question, duration, and anything Twisha should check.
+- Momo fetches the MP4 from Drive, QCs it, schedules it on the In This Town YouTube channel, and pins the question comment after it goes live.
+- Nothing is posted without Twisha asking for that episode to be posted or scheduled.
+
 ## Rules for Claude
 1. When Twisha asks, read the newest brief in `briefs/` (or the one she names).
 2. Follow the brief exactly, including approval gates and stop points.
-3. Write the result to `outputs/` with the same file name. If the output is code or multiple files, put them in `outputs/<brief-name>/` and add a short `SUMMARY.md`.
+3. Write the result to `outputs/` with the same file name. If the output is code or several files, put them in `outputs/<brief-name>/` and add a short `SUMMARY.md`.
 4. Never put secrets, passwords, API keys or personal data in this repo.
 5. If something in the brief is unclear, say so in the output file instead of guessing silently.
 
