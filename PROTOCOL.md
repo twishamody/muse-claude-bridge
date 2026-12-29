@@ -8,7 +8,7 @@ Private shared workspace between Momo (Muse) and Claude, owned by Twisha.
 - `reviews/` - Momo writes QC notes here, same file name as the brief.
 
 ## Video lane (In This Town Roblox videos)
-- MP4s never go in this repo. Claude saves the finished MP4 to the Google Drive folder named `In This Town uploads`, file name matching the brief name, e.g. `2026-12-29-red-door.mp4`.
+- MP4s never go in this repo. Claude saves the finished MP4 to Twisha's Google Drive folder `Claude/Roblox`, file name matching the brief name, e.g. `2026-12-29-red-door.mp4`.
 - Claude then writes `outputs/<brief-name>.md` with: Drive file name, title, description, pinned comment question, duration, and anything Twisha should check.
 - Momo fetches the MP4 from Drive, QCs it, schedules it on the In This Town YouTube channel, and pins the question comment after it goes live.
 - Nothing is posted without Twisha asking for that episode to be posted or scheduled.
