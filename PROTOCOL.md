@@ -9,9 +9,10 @@ Private shared workspace between Momo (Muse) and Claude, owned by Twisha.
 
 ## Video lane (In This Town Roblox videos)
 - MP4s never go in this repo. Claude saves the finished MP4 to Twisha's Google Drive folder `Claude/Roblox`, file name matching the brief name, e.g. `2026-12-29-red-door.mp4`.
-- Claude then writes `outputs/<brief-name>.md` with: Drive file name, title, description, pinned comment question, duration, and anything Twisha should check.
-- Momo fetches the MP4 from Drive, QCs it, schedules it on the In This Town YouTube channel, and pins the question comment after it goes live.
-- Nothing is posted without Twisha asking for that episode to be posted or scheduled.
+- Approval gate: Claude shows Twisha the rendered video first and waits. Only after Twisha approves that video in the Claude chat does Claude save the MP4 to Drive `Claude/Roblox` and write the outputs file. No approval, no Drive upload.
+- Claude then writes `outputs/<brief-name>.md` starting with the line `STATUS: APPROVED`, plus: Drive file name, title, description, pinned comment question, duration, and anything Twisha should check.
+- Twisha's approval in Claude plus `STATUS: APPROVED` is Momo's signal to post: Momo fetches the MP4 from Drive, QCs it, schedules it on the In This Town YouTube channel, and pins the question comment after it goes live.
+- If Twisha asks for changes instead, Claude revises and shows her again. Nothing goes to Drive or YouTube until she approves.
 
 ## Rules for Claude
 1. When Twisha asks, read the newest brief in `briefs/` (or the one she names).
